@@ -1,6 +1,6 @@
 # v1.0.6 Transactions
 
-| Name   |     Func Signature | Transaction |
+| Description   |     Func Signature | Transaction |
 |----------|:-------------:|------:|
 | **Deployment** | `0x60803461` |    [link](https://testnet.bscscan.com/tx/0xb9b2e1914e6d63efdc3a67acfae61d6a142714a9e6405b0f4ea78df147cc33ac) |
 | **CreateNewPool** |  `0x14877c38` | [link](https://testnet.bscscan.com/tx/0xc280793846ae9a205e1e574416054e1088f477ccf7da1bd4710438f9887a6071) |
