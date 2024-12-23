@@ -1,5 +1,9 @@
 # v1.0.6 Transactions
 
+**BSC Testnet Contract address:** 
+```solidity
+0xeff8a476a62Ba2Ff1C8a202BEC40b45B7b822EC1
+```
 | Description   |     Func Signature | Transaction |
 |----------|:-------------:|------:|
 | **Deployment** | `0x60803461` |    [link](https://testnet.bscscan.com/tx/0xb9b2e1914e6d63efdc3a67acfae61d6a142714a9e6405b0f4ea78df147cc33ac) |
@@ -8,3 +12,4 @@
 | **DispenseLock + DealProvider + LockDealProvider** | `0xda28ff53` |    [link](https://testnet.bscscan.com/tx/0x9f9ec223cf9b7445afdb3def59d2c73ef998dd0840be231e95dbbdf33b620e69) |
 | **DispenseLock + DealProvider + LockDealProvider + TimedDealProvider** | `0xda28ff53` |    [link](https://testnet.bscscan.com/tx/0x36ddf1c45de7d9e252a3ca645003ca00a7080f6df424c9267d80917bde472dd7) |
 | **Withdraw (safeTransferFrom to LockDealNFT)** | `0x42842e0e` |    [link](https://testnet.bscscan.com/tx/0xdb237666170219a97a7af0034b8fe1b4e8693da0104762789bcdbac71e368029) |
+
