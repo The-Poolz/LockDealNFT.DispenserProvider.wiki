@@ -12,4 +12,4 @@
 | **DispenseLock + DealProvider + LockDealProvider** | `0xda28ff53` |    [link](https://testnet.bscscan.com/tx/0x9f9ec223cf9b7445afdb3def59d2c73ef998dd0840be231e95dbbdf33b620e69) |
 | **DispenseLock + DealProvider + LockDealProvider + TimedDealProvider** | `0xda28ff53` |    [link](https://testnet.bscscan.com/tx/0x36ddf1c45de7d9e252a3ca645003ca00a7080f6df424c9267d80917bde472dd7) |
 | **Withdraw (safeTransferFrom to LockDealNFT)** | `0x42842e0e` |    [link](https://testnet.bscscan.com/tx/0xdb237666170219a97a7af0034b8fe1b4e8693da0104762789bcdbac71e368029) |
-
+| **Split (Send `ratio` and `receiver` bytes to LockDealNFT)** |  `0xb88d4fde` | [link](https://testnet.bscscan.com/tx/0x444cf8d4febe0ab4d7de1dde32b99bb17c7f59e500bd1c2a67383963549c36ff) |
