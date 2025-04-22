@@ -10,7 +10,7 @@ This is the main token that is distributed in the example.
 * **Purpose:** Distributed to participants based on allocation criteria.
 
 ## 💸 Refund Token
-A synthetic USD token created on the **BNB** Chain to facilitate refunds for participants who did not meet certain eligibility criteria or requested a refund
+A synthetic USD token created on the **BNB** Chain to facilitate refunds for participants who requested a refund.
 
 * **Token address:** 0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31
 * **BNB Scanner:** [View on BscScan](https://bscscan.com/address/0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31)
