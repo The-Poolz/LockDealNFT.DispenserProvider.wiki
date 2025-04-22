@@ -6,8 +6,8 @@
 This is the main token that is distributed in the example.
 
 * **Token address**: 0x0F5606B008Ac9f510c7936c49cDB7E28ea8C619F
-* **Purpose:** Distributed to participants based on allocation criteria.
 * **Coti Scanner** [View on COTI Scan](https://mainnet.cotiscan.io/address/0x0F5606B008Ac9f510c7936c49cDB7E28ea8C619F)
+* **Purpose:** Distributed to participants based on allocation criteria.
 
 ## 💸 Refund Token
 A synthetic USD token created on the **BNB** Chain to facilitate refunds for participants who did not meet certain eligibility criteria or requested a refund
