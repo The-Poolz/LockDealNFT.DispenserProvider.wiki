@@ -1,4 +1,4 @@
-# Example
+# Mainnet Example
 ## 🎯 Token for Distribution
 
 **Token address**: 0x0F5606B008Ac9f510c7936c49cDB7E28ea8C619F
