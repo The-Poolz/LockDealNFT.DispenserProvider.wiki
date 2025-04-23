@@ -37,3 +37,50 @@ An example transaction where a user calls dispenseLock to claim a refund via the
 * **dispenseLock call** - [View on BscScan](https://bscscan.com/tx/0xb2bf538d2afa573635412315aa7fd6ca9b0f868871e8be5cd9dbb18da6a7f4cd)
 
 This transaction ensures secure and verifiable disbursement of the refund amount to the eligible user.
+
+## Back-End Side
+
+Layer for the Lock-Deal-NFT system within the Poolz ecosystem. It manages off-chain data to support secure and efficient token distribution across multiple EVM-compatible networks. One of the key changes is the ability to make a refund at a time convenient for the users.
+
+JSON examples of data which storage in the database:
+```json
+{
+   "Assets":[
+      {
+         "ChainId":56,
+         "PoolId":68796,
+         "Dispensers":[
+            {
+               "IsTaken":false,
+               "RefundFinishTime":1745496000,
+               "Builders":[
+                  {
+                     "ProviderAddress":"0x09B158Df31Ec4eDf2dcD2c1dBDa60b69DAd01347",
+                     "WeiAmount":"10000000000000000000"
+                  }
+               ],
+               "UserAddress":"0x"
+            }
+         ]
+      },
+      {
+         "ChainId":2632500,
+         "PoolId":1,
+         "Dispensers":[
+            {
+               "IsTaken":false,
+               "RefundFinishTime":1745496000,
+               "Builders":[
+                  {
+                     "ProviderAddress":"0x756CD0834C2610f583B8324934A0269E3fef6f72",
+                     "WeiAmount":"50000000000000000000",
+                     "StartTime":1745323200
+                  }
+               ],
+               "UserAddress":"0x"
+            }
+         ]
+      }
+   ]
+}
+```
