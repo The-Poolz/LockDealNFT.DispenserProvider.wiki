@@ -9,7 +9,7 @@ This is the ERC20 token distributed to participants based on allocation criteria
 * **Coti Scanner** **[View on COTI Scan](https://mainnet.cotiscan.io/address/0x0F5606B008Ac9f510c7936c49cDB7E28ea8C619F)**
 
 ## 🪙 Participation Token  
-A synthetic USD token issued on the BNB Chain, used for processing refunds and participating in IDOs with USD-equivalent value.
+A synthetic USD token issued on the BNB Chain, used for participating in IDOs and processing refunds with USD-equivalent value.
 
 * **Token address:** 0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31  
 * **BNB Scanner:** **[View on BscScan](https://bscscan.com/address/0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31)**
