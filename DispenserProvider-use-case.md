@@ -24,6 +24,7 @@ Vaults are deployed to securely hold and manage tokens for distribution and refu
 * **Refund Vault Creation Tx:** [View on BscScan](https://bscscan.com/tx/0x8d9c592f944346dbd70edfa48ac8aad9dd15bf63e91198ccf9bf37e3f1e62dd5)
 
 ## DispenserProvider pool creation
+Token pools are created and tokens are locked for distribution according conditions.
 * **Coti Dispenser Pool:** [View on COTI Scan](https://mainnet.cotiscan.io/tx/0x477c65db01857c48b9f3f012643c4856033023021ea29570d4bf4b1565f8deb9)
 * **BNB Refund Dispenser Pool:** [View on BscScan](https://bscscan.com/tx/0xfa58f41656511e073089cea17e506c604e263657bb2d12d390b96da9a1803b18)
 
