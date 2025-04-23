@@ -14,20 +14,20 @@ A synthetic USD token issued on the BNB Chain, used for participating in IDOs an
 * **Token address:** 0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31  
 * **BNB Scanner:** **[View on BscScan](https://bscscan.com/address/0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31)**
 
-> **[InvestProvider](https://github.com/The-Poolz/LockDealNFT.InvestProvider)** is a smart contract required for creating new IDO pools. It enables the setup and management of investment pools within the Poolz ecosystem.
+> **[`InvestProvider`](https://github.com/The-Poolz/LockDealNFT.InvestProvider)** is a smart contract required for creating new IDO pools. It enables the setup and management of investment pools within the Poolz ecosystem.
 
 
 ## 🏦 Vault Creation
 
 Vaults are deployed to securely hold and manage tokens for distribution and refund operations.
 
-* **COTI Vault Creation Tx:** [View on COTI Scan](https://mainnet.cotiscan.io/tx/0x212fd3e51784834893a434ccce36ddcf87902765384b99c3d6cc83d7beda2073)
-* **Refund Vault Creation Tx:** [View on BscScan](https://bscscan.com/tx/0x8d9c592f944346dbd70edfa48ac8aad9dd15bf63e91198ccf9bf37e3f1e62dd5)
+* **COTI Vault Creation Tx:** **[View on COTI Scan](https://mainnet.cotiscan.io/tx/0x212fd3e51784834893a434ccce36ddcf87902765384b99c3d6cc83d7beda2073)**
+* **Refund Vault Creation Tx:** **[View on BscScan](https://bscscan.com/tx/0x8d9c592f944346dbd70edfa48ac8aad9dd15bf63e91198ccf9bf37e3f1e62dd5)**
 
 ## 🔄DispenserProvider pool creation
 Token pools are created and tokens are locked for distribution according conditions.
-* **Coti Dispenser Pool:** [View on COTI Scan](https://mainnet.cotiscan.io/tx/0x477c65db01857c48b9f3f012643c4856033023021ea29570d4bf4b1565f8deb9)
-* **BNB Refund Dispenser Pool:** [View on BscScan](https://bscscan.com/tx/0xfa58f41656511e073089cea17e506c604e263657bb2d12d390b96da9a1803b18)
+* **Coti Dispenser Pool:** **[View on COTI Scan](https://mainnet.cotiscan.io/tx/0x477c65db01857c48b9f3f012643c4856033023021ea29570d4bf4b1565f8deb9)**
+* **BNB Refund Dispenser Pool:** **[View on BscScan](https://bscscan.com/tx/0xfa58f41656511e073089cea17e506c604e263657bb2d12d390b96da9a1803b18)**
 
 ## 🖥️ User Interface
 A dedicated front-end interface was deployed to allow users to interact with the distribution and refund system. The UI provides real-time updates and transaction confirmations.
@@ -37,13 +37,13 @@ A dedicated front-end interface was deployed to allow users to interact with the
 ## 💼 Withdraw Example
 A sample transaction showing a withdrawal from the pool:
 
-* **dispenseLock call:** [View on COTI Scan](https://mainnet.cotiscan.io/tx/0xdff6426ad894a7059e248a7ae26ce1c9ba9882f4722d207a7de00987fcb29b61)
+* **dispenseLock call:** **[View on COTI Scan](https://mainnet.cotiscan.io/tx/0xdff6426ad894a7059e248a7ae26ce1c9ba9882f4722d207a7de00987fcb29b61)**
 
 This demonstrates the secure retrieval of funds from the distribution system when conditions are met.
 
 ## 🔁 Refund transaction
 An example transaction where a user calls dispenseLock to claim a refund via the BNB DispenserProvider pool.
-* **dispenseLock call:**  [View on BscScan](https://bscscan.com/tx/0xb2bf538d2afa573635412315aa7fd6ca9b0f868871e8be5cd9dbb18da6a7f4cd)
+* **dispenseLock call:**  **[View on BscScan](https://bscscan.com/tx/0xb2bf538d2afa573635412315aa7fd6ca9b0f868871e8be5cd9dbb18da6a7f4cd)**
 
 This transaction ensures secure and verifiable disbursement of the refund amount to the eligible user.
 
