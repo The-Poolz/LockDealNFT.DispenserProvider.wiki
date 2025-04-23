@@ -3,18 +3,19 @@
 
 ## 🎯 Token for Distribution
 
-This is the main token that is distributed in the example.
+This is the ERC20 token distributed to participants based on allocation criteria for the IDO.
 
 * **Token address**: 0x0F5606B008Ac9f510c7936c49cDB7E28ea8C619F
-* **Coti Scanner** [View on COTI Scan](https://mainnet.cotiscan.io/address/0x0F5606B008Ac9f510c7936c49cDB7E28ea8C619F)
-* **Purpose:** Distributed to participants based on allocation criteria.
+* **Coti Scanner** **[View on COTI Scan](https://mainnet.cotiscan.io/address/0x0F5606B008Ac9f510c7936c49cDB7E28ea8C619F)**
 
-## 💸 Refund Token
-A synthetic USD token issued on the BNB Chain for refunding participants upon request:
+## 🪙 Participation Token  
+A synthetic USD token issued on the BNB Chain, used for processing refunds and participating in IDOs with USD-equivalent value.
 
-* **Token address:** 0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31
-* **BNB Scanner:** [View on BscScan](https://bscscan.com/address/0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31)
-* **Purpose:** Used for processing refunds in USD equivalent value
+* **Token address:** 0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31  
+* **BNB Scanner:** **[View on BscScan](https://bscscan.com/address/0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31)**
+
+> **[InvestProvider](https://github.com/The-Poolz/LockDealNFT.InvestProvider)** is a smart contract required for creating new IDO pools. It enables the setup and management of investment pools within the Poolz ecosystem.
+
 
 ## 🏦 Vault Creation
 
