@@ -32,18 +32,19 @@ Token pools are created and tokens are locked for distribution according conditi
 A dedicated front-end interface was deployed to allow users to interact with the distribution and refund system. The UI provides real-time updates and transaction confirmations.
 
 ![image](https://github.com/user-attachments/assets/1400467f-d7e5-49fc-bdf4-6300a7071f36)
-## 🔁 Refund transaction
-An example transaction where a user calls dispenseLock to claim a refund via the BNB DispenserProvider pool.
-* **dispenseLock call** - [View on BscScan](https://bscscan.com/tx/0xb2bf538d2afa573635412315aa7fd6ca9b0f868871e8be5cd9dbb18da6a7f4cd)
-
-This transaction ensures secure and verifiable disbursement of the refund amount to the eligible user.
 
 ## 💼 Withdraw Example
 A sample transaction showing a withdrawal from the pool:
 
-Withdraw Transaction: [View on COTI Scan](https://mainnet.cotiscan.io/tx/0xdff6426ad894a7059e248a7ae26ce1c9ba9882f4722d207a7de00987fcb29b61)
+* **dispenseLock call:** [View on COTI Scan](https://mainnet.cotiscan.io/tx/0xdff6426ad894a7059e248a7ae26ce1c9ba9882f4722d207a7de00987fcb29b61)
 
 This demonstrates the secure retrieval of funds from the distribution system when conditions are met.
+
+## 🔁 Refund transaction
+An example transaction where a user calls dispenseLock to claim a refund via the BNB DispenserProvider pool.
+* **dispenseLock call:**  [View on BscScan](https://bscscan.com/tx/0xb2bf538d2afa573635412315aa7fd6ca9b0f868871e8be5cd9dbb18da6a7f4cd)
+
+This transaction ensures secure and verifiable disbursement of the refund amount to the eligible user.
 
 ## Back-End Side
 
