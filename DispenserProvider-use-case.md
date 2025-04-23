@@ -3,23 +3,23 @@
 
 ## 🎯 Token for Distribution
 
-This is the ERC20 token distributed to participants based on allocation criteria for the IDO.
+This is the **ERC20 token** distributed to participants based on allocation criteria for the **IDO**.
 
 * **Token address**: 0x0F5606B008Ac9f510c7936c49cDB7E28ea8C619F
-* **Coti Scanner** **[View on COTI Scan](https://mainnet.cotiscan.io/address/0x0F5606B008Ac9f510c7936c49cDB7E28ea8C619F)**
+* **Coti Scanner:** **[View on COTI Scan](https://mainnet.cotiscan.io/address/0x0F5606B008Ac9f510c7936c49cDB7E28ea8C619F)**
 
 ## 🪙 Participation Token  
-A synthetic USD token issued on the BNB Chain, used for participating in IDOs and processing refunds with USD-equivalent value.
+A **synthetic USD** token issued on the **BNB Chain**, used for participating in **IDOs** and processing refunds with USD-equivalent value.
 
-* **Token address:** 0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31  
+* **Token address:** 0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31
 * **BNB Scanner:** **[View on BscScan](https://bscscan.com/address/0xf3c5ab07ab706f2d47a1f39a04c80c8d71a0ab31)**
 
-> **[`InvestProvider`](https://github.com/The-Poolz/LockDealNFT.InvestProvider)** is a smart contract required for creating new IDO pools. It enables the setup and management of investment pools within the Poolz ecosystem.
+> **[`InvestProvider`](https://github.com/The-Poolz/LockDealNFT.InvestProvider)** is a smart contract required for creating new **IDO pools**. It enables the setup and management of investment pools within the **Poolz ecosystem**.
 
 
 ## 🏦 Vault Creation
 
-Vaults are deployed to securely hold and manage tokens for distribution and refund operations.
+**Vaults** are deployed to securely hold and manage tokens for distribution and refund operations.
 
 * **COTI Vault Creation Tx:** **[View on COTI Scan](https://mainnet.cotiscan.io/tx/0x212fd3e51784834893a434ccce36ddcf87902765384b99c3d6cc83d7beda2073)**
 * **Refund Vault Creation Tx:** **[View on BscScan](https://bscscan.com/tx/0x8d9c592f944346dbd70edfa48ac8aad9dd15bf63e91198ccf9bf37e3f1e62dd5)**
@@ -30,7 +30,7 @@ Token pools are created and tokens are locked for distribution according conditi
 * **BNB Refund Dispenser Pool:** **[View on BscScan](https://bscscan.com/tx/0xfa58f41656511e073089cea17e506c604e263657bb2d12d390b96da9a1803b18)**
 
 ## 🖥️ User Interface
-A dedicated front-end interface was deployed to allow users to interact with the distribution and refund system. The UI provides real-time updates and transaction confirmations.
+A dedicated front-end interface was deployed to allow users to interact with the distribution and refund system. The **UI** provides real-time updates and transaction confirmations.
 
 ![image](https://github.com/user-attachments/assets/1400467f-d7e5-49fc-bdf4-6300a7071f36)
 
